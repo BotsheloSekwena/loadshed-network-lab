@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+
+# Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Secrets and certificates: never commit private keys
+.env
+*.env
+*.key
+*.pem
+!**/public/*.pem
+certs/private/
+
+# Node.js
+node_modules/
+dist/
+npm-debug.log*
+
+# Java
+target/
+*.class
+.gradle/
+build/
+
+# .NET
+bin/
+obj/
+*.user
+
+# Python
+__pycache__/
+.venv/
+
+# Packet captures: commit the curated ones in evidence/, ignore scratch captures
+*.pcap
+!evidence/**/*.pcap
